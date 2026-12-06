@@ -5,8 +5,8 @@ Alles steckt in **einer einzigen Datei** (`index.html`): kein Build, kein Server
 
 ## Funktionen
 
-- Sortiment mit Mengenwahl (Caramellisierte Haselnuss-Bonbons, Caramel-Lollipops)
-- Caramel-Popcorn als «bald verfügbar» (Bestell-Buttons deaktiviert)
+- Sortiment mit Mengenwahl (Caramellisierte Haselnuss-Bonbons, Caramel-Lollipops, Caramel-Popcorn)
+- Neue Artikel lassen sich als «bald verfügbar» ankündigen (`soon:true` und `price:0`, Bestell-Buttons deaktiviert)
 - Warenkorb nur im Arbeitsspeicher des Browsers (nichts wird gespeichert)
 - Bestellung per E-Mail: Der Shop öffnet das Mailprogramm mit fertigem Bestelltext (`mailto:`). Falls das nicht klappt, kann der Text kopiert werden.
 - Lieferung nur in Winterthur Hegi (Adresse ist Pflichtfeld, keine Abholung)

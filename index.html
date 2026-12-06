@@ -164,7 +164,7 @@ const SHOP_EMAIL = "canussa@outlook.com";
 const PRODUCTS = [
   {id:"hazel", name:"Caramellisierte Haselnuss-Bonbons", desc:"Knackige Haselnüsse in goldenem Caramel gewendet. Süss, nussig und schön klebrig.", price:2, unit:"Säckli mit 10 Stück"},
   {id:"lolli", name:"Caramel-Lollipops", desc:"Goldgelbe Caramel-Lutscher am Stiel. Langsam schlecken, lange Freude!", price:1.5, unit:"Stück"},
-  {id:"popcorn", name:"Caramel-Popcorn", desc:"Luftig, knusprig und mit Caramel überzogen. Das gibt es bei uns bald!", price:0, unit:"Becher", soon:true}
+  {id:"popcorn", name:"Caramel-Popcorn", desc:"Luftig, knusprig und mit Caramel überzogen. Zum Teilen – oder auch nicht ;-)", price:1.5, unit:"Tüte"}
 ];
 const MAX = 20;
 const cart = {}; // Bestellung bleibt nur im Arbeitsspeicher
@@ -238,7 +238,8 @@ $("#copy").addEventListener("click", async () => {
 // Fotogalerie: neue Fotos hier ergänzen (bei GitHub Pages: src:"images/foto-3.jpg")
 const GALERIE = [
   {src:"images/foto-1.jpg", alt:"Zwei violette Papiersäckli, verziert mit Papier-Tannenbaum, Stern, Geschenk und Glitzer", caption:"Von uns verzierte Säckli"},
-  {src:"images/foto-2.jpg", alt:"Caramel-Lollipops in Klarsichtfolie, in einem Körbchen mit Tannenzweigen und Zieräpfeln", caption:"Lollipops im Körbchen"}
+  {src:"images/foto-2.jpg", alt:"Caramel-Lollipops in Klarsichtfolie, in einem Körbchen mit Tannenzweigen und Zieräpfeln", caption:"Lollipops im Körbchen"},
+  {src:"images/foto-3.jpg", alt:"Weisse Papier-Spitztüte, handbeschriftet mit Canussa und einer kleinen gezeichneten Nuss", caption:"Unsere Tüte, handbeschriftet"}
 ];
 const track = $("#track"), dots = $("#dots"), gprev = $("#gprev"), gnext = $("#gnext");
 track.innerHTML = GALERIE.map(g => `<figure class="slide"><img src="${g.src}" alt="${g.alt}"><figcaption>${g.caption}</figcaption></figure>`).join("");
